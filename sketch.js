@@ -15,7 +15,7 @@ let controllerImg;
 function preload() {
   // loadImage() takes a file path relative to index.html
   // The image is stored in the variable so we can use it later
-  controllerImg = loadImage("assets/images/controller.png");
+  controllerImg = loadImage("assets/images/Designer.png");
 }
 
 // ------------------------------------------------------------
@@ -30,7 +30,7 @@ function setup() {
 
   // background() fills the canvas with a colour
   // A single number = greyscale (0 is black, 255 is white)
-  background(30);
+  background(60);
 
   // ----------------------------------------------------------
   // SECTION 1: TEXT
